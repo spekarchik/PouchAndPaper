@@ -19,6 +19,9 @@
     "homepage": "${home_page}",
     "sources": "https://github.com/spekarchik/PouchAndPaper"
   },
+  "mixins": [
+    "pouchandpaper.mixins.json"
+  ],
   "license": "${mod_license}",
   "icon": "${logo}",
   "environment": "*",
