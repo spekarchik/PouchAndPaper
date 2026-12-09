@@ -1,5 +1,10 @@
 ## 📦 Version 3.0.6
 
+- Now supports Minecraft 26.4
+
+
+## 📦 Version 3.0.6
+
 ### 📝 Improvements
 - Optimized texture files by removing unnecessary metadata.
 - No gameplay changes.
