@@ -2,9 +2,10 @@ package com.pekar.pouchandpaper.blocks;
 
 import com.pekar.pouchandpaper.utils.Utils;
 import net.minecraft.core.BlockPos;
-import net.minecraft.sounds.SoundEvents;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.level.BlockGetter;
+import net.minecraft.world.level.block.sounds.BlockSoundSet;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.Shapes;
@@ -143,12 +144,12 @@ public abstract class FarmSack extends FarmContainer
     @Override
     protected void playAddSeedsSound(Player player, BlockPos pos)
     {
-        Utils.instance.sound.playSoundByBlock(player, pos, SoundEvents.NETHERRACK_BREAK);
+        Utils.instance.sound.playSoundByBlock(player, pos, BlockSoundSets.NETHERRACK, BlockSoundSet::breakSound);
     }
 
     @Override
     protected void playExtractSeedsSound(Player player, BlockPos pos)
     {
-        Utils.instance.sound.playSoundByBlock(player, pos, SoundEvents.NETHERRACK_HIT);
+        Utils.instance.sound.playSoundByBlock(player, pos, BlockSoundSets.NETHERRACK, BlockSoundSet::hitSound);
     }
 }

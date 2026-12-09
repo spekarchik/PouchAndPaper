@@ -1,7 +1,7 @@
 package com.pekar.pouchandpaper.blocks.entity;
 
 import net.minecraft.core.BlockPos;
-import net.minecraft.core.HolderLookup;
+import net.minecraft.core.HolderGetter;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.entity.BlockEntityType;
@@ -33,7 +33,7 @@ public abstract class FarmContainerBlockEntity extends BlockEntity
     }
 
     @Override
-    public CompoundTag getUpdateTag(HolderLookup.Provider registries)
+    public CompoundTag getUpdateTag(HolderGetter.Provider registries)
     {
         var tag = new CompoundTag();
         saveModTag(tag);

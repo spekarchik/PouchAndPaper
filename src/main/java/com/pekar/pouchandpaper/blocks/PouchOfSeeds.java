@@ -90,12 +90,12 @@ public abstract class PouchOfSeeds extends FarmContainer
     @Override
     protected void playAddSeedsSound(Player player, BlockPos pos)
     {
-        Utils.instance.sound.playSoundByBlock(player, pos, SoundEvents.CROP_PLANTED);
+        Utils.instance.sound.playSoundByBlock(player, pos, SoundEvents.CROP_PLANTED.value());
     }
 
     @Override
     protected void playExtractSeedsSound(Player player, BlockPos pos)
     {
-        Utils.instance.sound.playSoundByBlock(player, pos, SoundEvents.CROP_BREAK);
+        Utils.instance.sound.playSoundByBlock(player, pos, SoundEvents.CROP_BREAK.value());
     }
 }

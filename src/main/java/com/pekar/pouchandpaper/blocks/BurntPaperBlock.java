@@ -80,7 +80,7 @@ public class BurntPaperBlock extends PaperBlock implements EntityBlock
     @Override
     public int getFireSpreadSpeed(BlockState state, BlockGetter world, BlockPos pos, Direction face)
     {
-        return 60; // ignite: 5..60
+        return 0; // ignite: 5..60
     }
 
     @Override
