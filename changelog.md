@@ -1,5 +1,10 @@
 ## 📦 Version 3.0.7
 
+- Now supports Minecraft 26.4.1
+
+
+## 📦 Version 3.0.7
+
 - Ported to NeoForge **26.4.0.6-beta**.
 - Requires NeoForge **26.4.0.6-beta or newer**.
 
