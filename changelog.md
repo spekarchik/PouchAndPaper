@@ -1,3 +1,9 @@
+## 📦 Version 3.0.8
+
+### 📝 Improvements
+- Restored the old-style screen-width text wrapping in tooltips for mod items.
+
+
 ## 📦 Version 3.0.7
 
 - Now supports Minecraft 26.4.1
