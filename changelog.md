@@ -1,3 +1,9 @@
+## 📦 Version 3.0.9
+
+### 📝 Improvements
+- Improved tooltip formatting.
+
+
 ## 📦 Version 3.0.6
 
 - Now supports Minecraft 26.4.1
